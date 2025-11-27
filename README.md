@@ -1,7 +1,7 @@
 
 ---
 
-# ⭐ **Intelligent Procurement Companion Platform**
+# ⭐ **Smart Procurement Platform**
 
 ### *A MERN-based Procurement System Inspired by SAP Workflows with Analytics, Vendor Scoring & Fraud Detection*
 
